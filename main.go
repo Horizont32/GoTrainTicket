@@ -1,15 +1,15 @@
 package main
 
 import (
-	conf "TicketAssistantBot/config"
 	"log"
 
+	"github.com/horizont32/TicketAssistantBot/config"
 	tele "gopkg.in/telebot.v4"
 )
 
 func main() {
 
-	settings := conf.LoadSettings()
+	settings := config.LoadSettings()
 
 	botSettings := tele.Settings{
 		Token: settings.TG_BOT_TOKEN,

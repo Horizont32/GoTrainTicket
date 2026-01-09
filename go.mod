@@ -1,4 +1,4 @@
-module TicketAssistantBot
+module github.com/horizont32/TicketAssistantBot
 
 go 1.25
 
